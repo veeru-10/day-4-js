@@ -1,0 +1,106 @@
+
+:root{
+	--bg-1: #f6f8ff;
+	--bg-2: #eef6ff;
+	--card: #ffffff;
+	--accent: #5b8cff;
+	--muted: #6b7280;
+	--radius: 12px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+	margin:0;
+	font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	background: linear-gradient(135deg,var(--bg-1),var(--bg-2));
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	padding:40px 16px;
+	color:#0f172a;
+}
+
+form#user-details{
+	width:420px;
+	max-width:100%;
+	background:var(--card);
+	border-radius:var(--radius);
+	padding:28px;
+	box-shadow:0 8px 30px rgba(16,24,40,0.08);
+	border:1px solid rgba(99,102,241,0.04);
+}
+
+.title{
+	margin:0 0 18px 0;
+	font-size:20px;
+	font-weight:600;
+	color:#0b1220;
+	text-align:center;
+}
+
+.user-part{
+	margin-bottom:14px;
+}
+
+.user-part label{
+	display:block;
+	font-size:13px;
+	margin-bottom:6px;
+	color:var(--muted);
+}
+
+input[type="text"], textarea{
+	width:100%;
+	padding:10px 12px;
+	border-radius:10px;
+	border:1px solid #e6e8f0;
+	background:#fbfdff;
+	font-size:14px;
+	color:#0b1220;
+	transition:box-shadow .15s ease, border-color .15s ease, transform .05s ease;
+}
+
+input[type="text"]:focus, textarea:focus{
+	outline:none;
+	border-color:var(--accent);
+	box-shadow:0 6px 18px rgba(91,140,255,0.12);
+}
+
+textarea{
+	min-height:100px;
+	resize:vertical;
+}
+
+/* Simple inline controls layout */
+.user-part input[type="radio"], .user-part input[type="checkbox"]{
+	margin:0 8px 0 0;
+	transform:translateY(2px);
+}
+
+.user-part input[type="radio"] + label,
+.user-part input[type="checkbox"] + label{
+	margin-right:12px;
+}
+
+button[type="submit"]{
+	margin-top:8px;
+	width:100%;
+	padding:12px 14px;
+	border-radius:10px;
+	border:0;
+	background:linear-gradient(90deg,var(--accent),#3c6ef5);
+	color:#fff;
+	font-weight:600;
+	font-size:15px;
+	cursor:pointer;
+	box-shadow:0 8px 20px rgba(59,92,235,0.12);
+	transition:transform .12s ease, box-shadow .12s ease;
+}
+
+button[type="submit"]:active{transform:translateY(1px)}
+
+@media (max-width:420px){
+	form#user-details{padding:20px}
+}
+
